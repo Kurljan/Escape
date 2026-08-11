@@ -1,0 +1,441 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "deatt.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "1.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "3.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5,
+                7
+            ],
+            "scale": 2,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 119.75,
+                "y": 127.75
+            }
+        },
+        "4.tmx": {
+            "expandedObjectLayers": [
+                5,
+                3
+            ],
+            "scale": 2,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 120.25,
+                "y": 127.75
+            }
+        },
+        "5.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5,
+                4
+            ],
+            "scale": 1.5,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 119.66666666666669,
+                "y": 127.66666666666666
+            }
+        },
+        "6.tmx": {
+            "expandedObjectLayers": [
+                5,
+                4,
+                3
+            ],
+            "scale": 2,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 119.75,
+                "y": 135.75
+            }
+        },
+        "7.tmx": {
+            "scale": 2,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 127.75,
+                "y": 135.75
+            }
+        },
+        "Asylum2.tmx": {
+            "expandedObjectLayers": [
+                9,
+                2
+            ],
+            "scale": 1.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 199,
+                "y": 208.33333333333331
+            }
+        },
+        "Asylum3.tmx": {
+            "expandedObjectLayers": [
+                4,
+                3
+            ],
+            "scale": 1,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 207.5,
+                "y": 215.5
+            }
+        },
+        "Asyslum1.tmx": {
+            "expandedObjectLayers": [
+                9,
+                6,
+                5,
+                8,
+                11,
+                12,
+                2,
+                18,
+                7,
+                10
+            ],
+            "scale": 1,
+            "selectedLayer": 10,
+            "viewCenter": {
+                "x": 320.5,
+                "y": 319.5
+            }
+        },
+        "Basta.tmx": {
+            "expandedObjectLayers": [
+                5,
+                4,
+                3
+            ],
+            "scale": 2,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 159.75,
+                "y": 159.75
+            }
+        },
+        "C:/Users/User/Downloads/Bucketako/assets/tiles/Door.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/User/Downloads/Bucketako/assets/tiles/Wall.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/User/Downloads/Bucketako/assets/tiles/rooma.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/User/OneDrive/Desktop/Room1..tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 120,
+                "y": 79.66666666666666
+            }
+        },
+        "Chap.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Chapel.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5,
+                4
+            ],
+            "scale": 1.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 159.66666666666669,
+                "y": 159.66666666666666
+            }
+        },
+        "Doctor's Office.tmx": {
+            "expandedObjectLayers": [
+                9,
+                6,
+                8
+            ],
+            "scale": 1.5,
+            "selectedLayer": 7,
+            "viewCenter": {
+                "x": 159.66666666666669,
+                "y": 159.66666666666666
+            }
+        },
+        "Doors.tsx": {
+            "scaleInDock": 1
+        },
+        "FX8DY2.1.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "Flo.tsx": {
+            "scaleInDock": 0.25,
+            "scaleInEditor": 1
+        },
+        "Floor.1.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "Floor.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "Floor1.tsx": {
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "Fru.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Furniture.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "IsolationRoom.tmx": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 2,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 120.25,
+                "y": 119.75
+            }
+        },
+        "Isolationcamp.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5
+            ],
+            "scale": 2,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 120.25,
+                "y": 119.75
+            }
+        },
+        "Kitchen.tmx": {
+            "expandedObjectLayers": [
+                6,
+                8,
+                7
+            ],
+            "scale": 2,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 136.25,
+                "y": 119.75
+            }
+        },
+        "Kitchen.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Morgue.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5,
+                7
+            ],
+            "scale": 1.5,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 159.66666666666669,
+                "y": 159.66666666666666
+            }
+        },
+        "Nurse Quarters.tmx": {
+            "expandedObjectLayers": [
+                4,
+                3
+            ],
+            "scale": 1,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 159.5,
+                "y": 159.5
+            }
+        },
+        "NurseOffice.tmx": {
+            "expandedObjectLayers": [
+                5,
+                4
+            ],
+            "scale": 1.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 159.66666666666669,
+                "y": 159.66666666666666
+            }
+        },
+        "Room1.tmx": {
+            "expandedObjectLayers": [
+                9,
+                6,
+                5,
+                8,
+                7
+            ],
+            "scale": 3,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 160.16666666666663,
+                "y": 120.16666666666666
+            }
+        },
+        "StorageRoom.tmx": {
+            "expandedObjectLayers": [
+                5,
+                4,
+                3
+            ],
+            "scale": 1.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 247,
+                "y": 176.33333333333331
+            }
+        },
+        "Treatment Room.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5,
+                4
+            ],
+            "scale": 1.5,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 135.66666666666669,
+                "y": 119.66666666666666
+            }
+        },
+        "deatt.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5,
+                4
+            ],
+            "scale": 1,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 26.5,
+                "y": 59.5
+            }
+        },
+        "eletric.tmx": {
+            "expandedObjectLayers": [
+                6,
+                5
+            ],
+            "scale": 1.5,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 119.66666666666669,
+                "y": 127.66666666666666
+            }
+        },
+        "experiment.tmx": {
+            "scale": 0.505875,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 799.604645416358,
+                "y": 799.6046454163579
+            }
+        },
+        "fo.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        },
+        "tiel.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "untitled.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 159.33333333333337,
+                "y": 159.33333333333331
+            }
+        }
+    },
+    "last.imagePath": "C:/Escape3/assets",
+    "map.height": 15,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 15,
+    "openFiles": [
+        "eletric.tmx",
+        "Flo.tsx",
+        "Floor.1.tsx",
+        "Floor.tsx",
+        "Floor1.tsx",
+        "Fru.tsx",
+        "Furniture.tsx",
+        "FX8DY2.1.tsx",
+        "1.tsx",
+        "Chap.tsx",
+        "Kitchen.tsx",
+        "tiel.tsx",
+        "Isolationcamp.tmx",
+        "IsolationRoom.tmx",
+        "Kitchen.tmx",
+        "4.tmx",
+        "Asyslum1.tmx",
+        "C:/Users/User/OneDrive/Desktop/Room1..tmx",
+        "Asylum3.tmx",
+        "5.tmx",
+        "3.tmx",
+        "Asylum2.tmx",
+        "Chapel.tmx",
+        "Doctor's Office.tmx",
+        "Nurse Quarters.tmx",
+        "Room1.tmx",
+        "Treatment Room.tmx",
+        "6.tmx",
+        "Morgue.tmx",
+        "7.tmx",
+        "Basta.tmx",
+        "NurseOffice.tmx",
+        "fo.tsx",
+        "untitled.tmx",
+        "StorageRoom.tmx",
+        "deatt.tmx"
+    ],
+    "project": "tiles.tiled-project",
+    "recentFiles": [
+        "eletric.tmx",
+        "Flo.tsx",
+        "Floor.1.tsx",
+        "Floor.tsx",
+        "Floor1.tsx",
+        "Fru.tsx",
+        "Furniture.tsx",
+        "FX8DY2.1.tsx",
+        "1.tsx",
+        "Chap.tsx",
+        "Kitchen.tsx",
+        "tiel.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

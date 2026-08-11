@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="25" height="26" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="53">
+ <tileset firstgid="1" source="Floor1.tsx"/>
+ <tileset firstgid="6145" source="Floor.tsx"/>
+ <layer id="1" name="Tile Layer 1" width="25" height="26" offsetx="-0.513961" offsety="1.42109e-14">
+  <data encoding="csv">
+3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,
+3691,0,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,3691,
+3691,0,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,3691,
+3691,0,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,3691,
+3691,0,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,3691,
+3691,0,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,3691,
+3691,0,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,0,3403,0,0,0,0,0,0,3691,
+3691,3403,3403,3403,3403,3403,3403,4279,4279,3403,3403,3403,4279,4279,3403,3403,3403,3403,4279,4279,3403,3403,3403,3403,3691,
+3691,0,0,0,0,0,3403,1082,2861,503,503,503,2861,1082,2861,1082,1082,1082,2861,1082,3403,1126,985,1126,3691,
+3691,0,0,0,0,0,3403,2861,1082,2861,503,2861,1082,2861,1082,2861,1082,2861,1082,2861,3403,985,1126,985,3691,
+3691,0,0,0,0,0,3403,1082,2861,1082,2861,1082,2861,1082,2861,1082,2861,1082,2861,1082,3403,1126,985,985,3691,
+3691,0,0,0,0,0,3403,1082,1082,2861,1082,2861,1082,1082,1082,2861,1082,1082,1082,2861,3403,1126,1126,985,3691,
+3691,0,0,0,0,0,4279,1082,2861,1082,2861,1082,2861,1082,2861,1082,2861,1082,2861,1082,4279,1126,985,1126,3691,
+3691,0,0,0,0,0,4279,2861,1082,2861,1082,2861,1082,2861,1082,2861,1082,2861,1082,2861,4279,985,1126,985,3691,
+3691,0,0,0,0,0,3403,1082,2861,1082,1082,1082,2861,1082,2861,1082,1082,1082,2861,1082,3403,1126,985,1126,3691,
+3691,0,0,0,0,0,3403,3403,3403,3403,3403,3403,3403,3403,3403,3403,3403,3403,3403,3403,3403,985,1126,1126,3691,
+3691,0,0,0,0,0,8619,356,356,356,3680,0,0,0,0,0,0,3680,985,1126,1126,1126,985,1126,3691,
+3691,0,0,0,0,0,8619,798,356,798,3680,0,0,0,0,0,0,3680,1126,985,1126,985,1126,985,3691,
+3691,3680,3680,3680,3680,3680,3680,580,798,580,3680,0,0,0,0,0,0,3680,985,1126,985,1126,985,1126,3691,
+3691,0,0,0,0,0,3680,798,580,798,3680,0,0,0,0,0,0,3680,1126,985,1126,1126,1126,985,3691,
+3691,0,0,0,0,0,4279,580,580,580,3680,0,0,0,0,0,0,3680,985,1126,985,1126,985,1126,3691,
+3691,0,0,0,0,0,4279,603,580,603,3680,0,0,0,0,0,0,3680,1126,985,3691,3691,4279,4279,3691,
+3691,0,0,0,0,0,3680,1029,985,1029,3680,3680,3680,4279,4279,3680,3680,3680,985,1126,3691,0,0,0,3691,
+3691,0,0,0,0,0,3680,985,1029,985,1126,985,1126,1126,1126,985,1126,985,1126,985,3691,0,0,0,3691,
+3691,0,0,0,0,0,3680,1029,1029,1029,985,1126,985,1126,985,1126,985,1126,1126,1126,3691,0,0,0,3691,
+3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691,3691
+</data>
+ </layer>
+ <objectgroup id="2" name="Collision">
+  <object id="1" x="398.667" y="-0.666667" width="0.666667" height="416"/>
+  <object id="2" x="-4" y="-1.33333" width="405.333" height="0.666667"/>
+  <object id="3" x="-4.66667" y="-4" width="2" height="420"/>
+  <object id="4" x="-2.66667" y="413.333" width="401.333" height="2"/>
+  <object id="8" x="94.6057" y="112.849" width="9.39394" height="63.5151"/>
+  <object id="9" x="95.1512" y="239.333" width="8.18182" height="64"/>
+  <object id="10" x="102.545" y="244.545" width="225.712" height="3.45455"/>
+  <object id="12" x="325.515" y="119.636" width="2.78788" height="62.3636"/>
+  <object id="13" x="326.122" y="110" width="72.0606" height="10"/>
+  <object id="16" x="236.122" y="117.333" width="41.2122" height="3.33333"/>
+  <object id="18" x="101.333" y="370.667" width="2.66667" height="38.6667"/>
+  <object id="21" x="150.242" y="118" width="34.9091" height="2.18182"/>
+  <object id="26" x="280" y="248.667" width="1.33333" height="111.333"/>
+  <object id="27" x="245.417" y="352.75" width="35.125" height="7.625"/>
+  <object id="28" x="167.333" y="248" width="0.666667" height="110.667"/>
+  <object id="29" x="168.208" y="352.333" width="31.6667" height="7.16667"/>
+  <object id="42" x="168.545" y="248.182" width="110.545" height="104.364"/>
+  <object id="44" x="0" y="1.33333" width="95.3333" height="412.333"/>
+  <object id="45" x="15.6667" y="1" width="382.667" height="111"/>
+  <object id="46" x="324.727" y="226.727" width="4.18182" height="19.8523"/>
+  <object id="47" x="101.5" y="404.25" width="298.25" height="10.75"/>
+  <object id="49" x="328.25" y="352.25" width="54.5" height="47.25"/>
+  <object id="50" x="328.25" y="341.5" width="20.75" height="10.75"/>
+ </objectgroup>
+ <objectgroup id="9" name="Doors">
+  <object id="33" x="111.75" y="112.333" width="31.5833" height="31.75">
+   <properties>
+    <property name="destinationMap" value="7.tmx"/>
+    <property name="exitPositionX" type="float" value="198.43582"/>
+    <property name="exitPositionY" type="float" value="13.3476095"/>
+    <property name="hasMonster" type="bool" value="false"/>
+    <property name="isLocked" type="bool" value="false"/>
+    <property name="password" value=""/>
+   </properties>
+  </object>
+  <object id="34" x="191.5" y="111.917" width="32.6667" height="31.5833">
+   <properties>
+    <property name="destinationMap" value="NurseQuarters.tmx"/>
+    <property name="exitPositionX" type="float" value="225.0756"/>
+    <property name="exitPositionY" type="float" value="5.710291"/>
+    <property name="hasMonster" type="bool" value="false"/>
+    <property name="isLocked" type="bool" value="true"/>
+    <property name="password" value="nurseQ"/>
+   </properties>
+  </object>
+  <object id="35" x="286.75" y="112.167" width="32.5" height="31.6667">
+   <properties>
+    <property name="destinationMap" value="6.tmx"/>
+    <property name="exitPositionX" type="float" value="177.77782"/>
+    <property name="exitPositionY" type="float" value="2.6432"/>
+    <property name="hasMonster" type="bool" value="false"/>
+    <property name="isLocked" type="bool" value="false"/>
+    <property name="password" value=""/>
+   </properties>
+  </object>
+  <object id="37" x="95.6667" y="191.75" width="32.1667" height="32.3333">
+   <properties>
+    <property name="destinationMap" value="Basta.tmx"/>
+    <property name="exitPositionX" type="float" value="244.93417"/>
+    <property name="exitPositionY" type="float" value="7.732345"/>
+    <property name="hasMonster" type="bool" value="false"/>
+    <property name="isLocked" type="bool" value="true"/>
+    <property name="password" value="basta"/>
+   </properties>
+  </object>
+  <object id="38" x="95.5833" y="320.083" width="31.8333" height="32.4167">
+   <properties>
+    <property name="destinationMap" value="Doctors Office.tmx"/>
+    <property name="exitPositionX" type="float" value="259.06476"/>
+    <property name="exitPositionY" type="float" value="14.547755"/>
+    <property name="hasMonster" type="bool" value="false"/>
+    <property name="isLocked" type="bool" value="false"/>
+    <property name="password" value="doctorOffice"/>
+   </properties>
+  </object>
+  <object id="40" x="207.167" y="351.917" width="32.0833" height="32.0833">
+   <properties>
+    <property name="destinationMap" value="NurseOffice.tmx"/>
+    <property name="exitPositionX" type="float" value="236.2186"/>
+    <property name="exitPositionY" type="float" value="12.002977"/>
+    <property name="hasMonster" type="bool" value="false"/>
+    <property name="isLocked" type="bool" value="true"/>
+    <property name="password" value="nurseOffice"/>
+   </properties>
+  </object>
+  <object id="41" x="351.5" y="320.125" width="31.5" height="31.5">
+   <properties>
+    <property name="destinationMap" value="Asylum1.tmx"/>
+    <property name="exitPositionX" type="float" value="566.49365"/>
+    <property name="exitPositionY" type="float" value="87.41262"/>
+    <property name="hasMonster" type="bool" value="false"/>
+    <property name="isLocked" type="bool" value="false"/>
+    <property name="password" value=""/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="10" name="SpawnItems">
+  <object id="52" x="255.833" y="209.167" width="31.6667" height="31.6667">
+   <properties>
+    <property name="id" value="27"/>
+    <property name="keyCode" value=""/>
+    <property name="type" value="medkit"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

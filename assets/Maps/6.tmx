@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="15" height="17" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="29">
+ <tileset firstgid="1" source="Floor.tsx"/>
+ <tileset firstgid="6145" source="Chap.tsx"/>
+ <tileset firstgid="7106" source="Fru.tsx"/>
+ <tileset firstgid="8067" source="Doors.tsx"/>
+ <layer id="1" name="Tile Layer 1" width="15" height="17">
+  <data encoding="csv">
+2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,
+2475,716,717,718,718,716,717,718,716,717,718,716,717,718,2475,
+2475,780,781,782,718,780,781,782,780,781,782,716,717,718,2475,
+2475,844,845,716,717,718,718,846,844,845,846,780,781,782,2475,
+2475,908,716,717,718,718,782,718,718,718,718,718,845,846,2475,
+2475,716,716,717,718,782,846,716,717,718,782,782,717,718,2475,
+2475,780,716,717,718,846,910,780,781,782,846,846,717,718,2475,
+2475,844,780,781,782,717,718,844,845,846,718,910,717,718,2475,
+2475,908,844,845,846,781,782,908,909,910,782,910,717,718,2475,
+2475,716,908,909,910,845,846,846,844,845,846,717,718,718,2475,
+2475,780,844,780,908,909,910,910,908,909,910,718,782,718,2475,
+2475,844,908,844,844,908,908,908,908,909,910,718,846,718,2475,
+2475,908,908,908,908,908,909,910,718,718,782,716,717,718,2475,
+2475,908,909,910,908,909,910,910,782,782,846,780,781,782,2475,
+2475,908,909,910,846,908,909,910,846,846,910,844,845,846,2475,
+2475,908,909,910,910,910,908,909,910,910,908,908,909,910,2475,
+2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475,2475
+</data>
+ </layer>
+ <layer id="2" name="Tile Layer 2" width="15" height="17">
+  <data encoding="csv">
+6590,6591,6592,6593,6594,6595,7187,7188,7189,7190,0,7509,7510,7511,7512,
+6621,6622,6623,6624,6625,6626,7218,7219,7220,7221,7438,7540,7541,7542,7543,
+6652,6653,6654,6655,6656,6657,7249,7250,7251,7252,7438,7571,7572,7573,7574,
+6683,6684,6685,6686,6687,6688,7280,7281,7282,7283,7469,7470,7471,7472,6537,
+6714,6715,6716,6717,6718,6719,0,0,0,0,0,0,0,0,0,
+0,7355,7356,0,0,0,0,0,0,0,0,0,0,0,0,
+0,7386,7387,0,0,7496,7497,7498,7499,0,0,0,0,0,0,
+0,7417,7418,0,0,7527,7528,7529,7530,0,0,0,0,0,0,
+7648,7649,7650,7651,0,7558,7559,7560,7561,0,0,0,0,0,0,
+7679,7680,7681,7682,0,7589,7215,7216,7592,0,0,0,0,0,0,
+7710,7711,7712,7713,0,0,7246,7247,0,0,0,0,0,0,0,
+7648,7649,7650,7651,0,0,7277,7278,0,0,0,0,0,0,0,
+7679,7680,7681,7682,0,0,0,0,0,0,0,0,0,0,0,
+7710,7711,7712,7713,0,0,0,0,0,0,0,8076,8077,8078,0,
+7741,7742,7743,7744,0,0,0,0,0,0,0,8107,8108,8109,0,
+0,0,0,0,0,0,0,0,0,0,0,8138,8139,8140,0,
+0,0,0,0,0,0,0,0,0,0,0,8169,8170,8171,0
+</data>
+ </layer>
+ <objectgroup id="5" name="Doors">
+  <object id="5" x="182.185" y="216.148" width="35.5245" height="55.0987">
+   <properties>
+    <property name="destinationMap" value="Asylum2.tmx"/>
+    <property name="exitPositionX" type="float" value="276.33887"/>
+    <property name="exitPositionY" type="float" value="268.84882"/>
+    <property name="hasMonster" type="bool" value="false"/>
+    <property name="isLocked" type="bool" value="false"/>
+    <property name="password" value=""/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="Collision">
+  <object id="1" x="230.617" y="0.753127" width="9.38258" height="271.099"/>
+  <object id="2" x="0.5" y="-0.0678546" width="239.105" height="1.78396"/>
+  <object id="3" x="0.5" y="1.21607" width="15.0183" height="270.284"/>
+  <object id="4" x="3" y="256.84" width="179.043" height="14.6603"/>
+  <object id="13" x="217.947" y="256.143" width="22.4687" height="15.0861"/>
+  <object id="14" x="20.2048" y="2.49811" width="60.7835" height="45.7344"/>
+  <object id="15" x="111.365" y="14.6954" width="27.3147" height="21.7656"/>
+  <object id="16" x="199.976" y="6.49186" width="23.9875" height="17.7531"/>
+  <object id="17" x="20.6985" y="180.103" width="30.7652" height="24.6112"/>
+  <object id="18" x="19.7727" y="133.35" width="32.8638" height="14.5804"/>
+  <object id="19" x="21.5874" y="89.7695" width="22.4812" height="5.64822"/>
+  <object id="20" x="92.8651" y="118.016" width="33.4812" height="5.67902"/>
+  <object id="21" x="181.997" y="269.946" width="36.9129" height="1.28393"/>
+  <object id="22" x="107.208" y="157.602"/>
+ </objectgroup>
+ <objectgroup id="6" name="SpawnItems">
+  <object id="26" x="108.792" y="97.4296" width="18.6587" height="18.2728">
+   <properties>
+    <property name="id" value="18"/>
+    <property name="keyCode" value="basta"/>
+    <property name="texture" value="9"/>
+    <property name="type" value="key"/>
+   </properties>
+  </object>
+  <object id="27" x="15.3863" y="226.484" width="20.5845" height="20.1588">
+   <properties>
+    <property name="id" value="19"/>
+    <property name="keyCode" value="isolationC"/>
+    <property name="texture" value="15"/>
+    <property name="type" value="key"/>
+   </properties>
+  </object>
+  <object id="28" x="201.943" y="31.181" width="21.0932" height="21.0932">
+   <properties>
+    <property name="id" value="30"/>
+    <property name="keyCode" value=""/>
+    <property name="type" value="medkit"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="Object">
+  <object id="6" x="33.5" y="15" width="33.5" height="34.5"/>
+  <object id="7" x="111.5" y="15" width="22.5" height="33"/>
+  <object id="8" x="203" y="14.5" width="15" height="20"/>
+  <object id="9" x="29.5" y="191" width="16" height="27.5"/>
+  <object id="10" x="30.5" y="142" width="12" height="21"/>
+  <object id="11" x="27.5" y="92" width="9" height="9.5"/>
+  <object id="12" x="93" y="118" width="20" height="6"/>
+ </objectgroup>
+</map>
